@@ -31,5 +31,7 @@ BOM:
 |Resistors|5|$5.55|https://www.aliexpress.com/item/1005011772534173.html?spm=a2g0o.cart.0.0.778838daPJe0Vl&mp=1||
 |0.96" OLED|1|$2.23|https://www.aliexpress.com/item/1005006827999782.html?spm=a2g0o.cart.0.0.6f1e38daj4PjJx&mp=1||
 |Case|1|$5|N/A|Friend is printing for me|
+|PCB|1|$4|jlcpbc.com||
+|Shipping||$1.5|||
 
-Total = $14.14
+Total = $19.64
