@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/c0ozsxnvj7h9994qgxy1r548)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> A volume control unit with LEDs using Charlieplexing to show the position of the encoder from 0
+> A volume control unit with LEDs using Charlieplexing to show the position of the encoder from 0. It also has an OLED to show upcoming events that can be changed in the code!
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
