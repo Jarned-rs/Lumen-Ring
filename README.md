@@ -32,6 +32,7 @@ BOM:
 |0.96" OLED|1|$2.23|https://www.aliexpress.com/item/1005006827999782.html?spm=a2g0o.cart.0.0.6f1e38daj4PjJx&mp=1||
 |Case|1|$5|N/A|Friend is printing for me|
 |PCB|1|$4|jlcpbc.com||
+|Rotary Encoder|1|0|N/A|Already Owned|
 |Shipping||$1.5|||
 
 Total = $19.64
