@@ -16,12 +16,14 @@ On a basic GPIO port, we have 2 main modes that they can be in, either HIGH or L
 - It finds the right LEDs and turns them on
 
 # Photos
-Case:
-<img width="1734" height="1087" alt="image" src="https://github.com/user-attachments/assets/3e24c82c-5935-48ac-8b14-49a1d19b2c40" />
 Schematic:
 <img width="926" height="824" alt="image" src="https://github.com/user-attachments/assets/3380ec48-67ae-42b3-8cf0-f9dcbc00c406" />
 PCB:
 <img width="1396" height="747" alt="image" src="https://github.com/user-attachments/assets/6ea77a98-653e-4cc7-95b9-79d77b2fe563" />
+ASSEMBLY:
+<img width="1548" height="882" alt="Screenshot 2026-12-15 184631" src="https://github.com/user-attachments/assets/6f7ee0af-fcd3-44c2-b878-562fd7e2a0e1" />
+<img width="1710" height="748" alt="Screenshot 2026-12-15 184636" src="https://github.com/user-attachments/assets/fabee21c-85a6-4898-93d3-a57e129e5c0c" />
+
 
 BOM:
 |Part|QTY|Price|Link|Note|
